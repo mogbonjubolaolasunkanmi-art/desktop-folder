@@ -1,0 +1,64 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  /* color: white; */
+}
+.generalBox {
+  background-color: white;
+  height: 100vh;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* padding: 20px 50px; */
+  padding-top: 40px;
+}
+/* .nav-bar {
+  /* display: flex; */
+  /* justify-content: space-around;  */
+  /* align-items: center; */
+  /* width: 70%; */
+*/
+/* nav {
+  margin: 0px 20px;
+} */
+.nav-link1 {
+  padding-left: 30px;
+}
+.nav-link {
+  text-decoration: none;
+  color: black;
+}
+.nav-button {
+  padding: 10px;
+  border-radius: 20%;
+}
+.imageTextHolder {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 100px;
+}
+.textHolder {
+  margin-bottom: 100px;
+}
+.textHolder h1 {
+  width: 600px;
+  font-size: 70px;
+  font-weight: 600;
+}
+.hero-image {
+  width: 50%;
+}
+.textHolder p {
+  margin-bottom: 70px;
+}
+.textHolder button {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  border-radius: 20%;
+}
